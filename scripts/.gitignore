@@ -1,2 +1,3 @@
 # Ignored
 .env
+.build_log
